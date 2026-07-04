@@ -1,0 +1,20 @@
+{
+  "name": "@ai-starter/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "dependencies": {
+    "@cloudflare/ai-chat": "catalog:",
+    "@cloudflare/think": "catalog:",
+    "@hono/clerk-auth": "catalog:",
+    "agents": "catalog:",
+    "ai": "catalog:",
+    "hono": "catalog:",
+    "workers-ai-provider": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "catalog:"
+  }
+}

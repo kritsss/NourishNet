@@ -1,0 +1,36 @@
+{
+  "name": "frontend",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vp install && wrangler d1 migrations apply food-bank-db && vp dev",
+    "build": "tsc && vp build",
+    "preview": "vp preview",
+    "cf-typegen": "wrangler types",
+    "migrate": "wrangler d1 migrations apply food-bank-db"
+  },
+  "dependencies": {
+    "@ai-starter/ui": "workspace:*",
+    "@clerk/clerk-js": "catalog:",
+    "@clerk/react": "catalog:",
+    "@cloudflare/ai-chat": "catalog:",
+    "@tanstack/react-router": "catalog:",
+    "@tanstack/react-router-devtools": "catalog:",
+    "agents": "catalog:",
+    "ky": "catalog:",
+    "lucide-react": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "catalog:",
+    "@tailwindcss/vite": "catalog:",
+    "@tanstack/router-plugin": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "tailwindcss": "catalog:",
+    "wrangler": "catalog:"
+  }
+}

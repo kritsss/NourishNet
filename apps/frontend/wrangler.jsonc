@@ -1,0 +1,37 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "food-assistant",
+  "compatibility_date": "2026-06-30",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "../api/src/index.ts",
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/agents/*"],
+  },
+  "ai": {
+    "binding": "AI",
+    "remote": true,
+  },
+  "d1_databases": [
+    {
+      "binding": "FOOD_BANK_DB",
+      "database_name": "food-bank-db",
+      "database_id": "83eaee6b-afe3-4e39-9bb8-cc4251731c77",
+      "remote": false,
+    },
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "InventoryAgent",
+        "class_name": "InventoryAgent",
+      },
+    ],
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["InventoryAgent"],
+    },
+  ],
+}
