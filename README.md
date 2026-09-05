@@ -1,4 +1,4 @@
-# Nutrensa
+# NourishNet
 
 ## Setup
 
@@ -19,7 +19,7 @@ vp run dev
 
 ## Overview
 
-Nutrensa is a hackathon project that helps food banks coordinate recipients, donors, volunteers, and inventory in one shared platform.
+NourishNet is a project that helps food banks coordinate recipients, donors, volunteers, and inventory in one shared platform.
 
 The app supports three role-based flows: recipients can find nearby food banks and filter by dietary needs, donors can see urgent needs and volunteer opportunities, and food-bank staff can manage inventory through a dashboard with AI assistance.
 
@@ -36,7 +36,7 @@ The goal is to make food-bank operations more transparent, reduce delays between
 
 ## Architecture
 
-Nutrensa is organized as a Vite+ monorepo with separate app and package workspaces.
+NourishNet is organized as a Vite+ monorepo with separate app and package workspaces.
 
 - `apps/frontend` contains the React frontend, routes, Cloudflare/Vite integration, and D1 migrations.
 - `apps/api` contains the Hono API, inventory endpoints, and Cloudflare AI agent logic.
